@@ -33,3 +33,15 @@
 | image_url   | varchar     | not null                           |
 | created_at  | date_time   |                                    |
 | updated_at  | date_time   |                                    |
+
+
+### Follows table
+| column name | column type | constraints                        |
+|-------------|-------------|------------------------------------|
+| id          | int         | PK                                 |
+| user_id     | int         | FK (references users.id), not null |
+| follower_id | int         | FK (references users.id), not null |
+| created_at  | date_time   |                                    |
+| updated_at  | date_time   |                                    |
+
+
