@@ -17,3 +17,15 @@
 ## Acceptance Criteria
 * On Splash Page there is a demo button
 * After clicking demo button, you are logged in as a demo user and redirected to the demo user home feed page
+# Log Out
+## User Story
+* As a registered and logged in user, I want to be able to log out of ""
+## Acceptance Criteria
+* A registered and logged in user has a profile button, clicking on that profile button will display a drop down with logout button
+* Clicking the logout button will log out the user and redirect them to the splash page
+
+# Posts
+## User Stories
+* 
+## Acceptance Criteria
+* 
