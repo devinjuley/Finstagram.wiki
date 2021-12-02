@@ -22,3 +22,14 @@
 | content     | varchar     |                                    |
 | created_at  | date_time   |                                    |
 | updated_at  | date_time   |                                    |
+
+
+### Images Table
+| column name | column type | constraints                        |
+|-------------|-------------|------------------------------------|
+| id          | int         | PK                                 |
+| user_id     | int         | FK (references users.id), not null |
+| post_id     | int         | FK (references posts.id), not null |
+| image_url   | varchar     | not null                           |
+| created_at  | date_time   |                                    |
+| updated_at  | date_time   |                                    |
