@@ -24,6 +24,8 @@
 * A registered and logged in user has a profile button, clicking on that profile button will display a drop down with logout button
 * Clicking the logout button will log out the user and redirect them to the splash page
 
+***
+
 # Posts
 ## User Stories
 * 
