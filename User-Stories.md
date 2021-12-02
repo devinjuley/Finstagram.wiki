@@ -56,5 +56,23 @@
 
 ***
 
+# Search
+## User Stories
+* As a registered and logged in user, I want to be able to search for other users
+## Acceptance Criteria
+* On every page, there will be a search bar in the navbar
+* Entering text and submitting this field will redirect to a results page
+* Results displayed will show other users that match the search field entry
+
+***
+
+# Follows
+## User Stories
+* As a registered and logged in user, I want to be able to follow other users, and have their posts populate my main feed
+* As a registered and logged in user, I want to be able to see who I follow on the right hand side of my main feed 
+## Acceptance Criteria
+* On each user page, there will be a follow button
+* Clicking this follow button will add the user to the follows list displayed on my main feed
+* Each of the displayed followings will be a link, clicking this link will redirect me to the user's profile page
 
 
