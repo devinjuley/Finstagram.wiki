@@ -1,5 +1,7 @@
 # Database Schema
 
+![](https://github.com/devinjuley/Finstagram/blob/main/instagram_clone.png)
+
 
 ### Users Table
 | column name | column type | constraints                        |
