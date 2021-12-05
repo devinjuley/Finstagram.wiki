@@ -40,8 +40,8 @@
 | column name | column type | constraints                        |
 |-------------|-------------|------------------------------------|
 | id          | int         | PK                                 |
-| user_id     | int         | FK (references users.id), not null |
-| follows_user_id | int         | FK (references users.id), not null |
+| follower_id | int         | FK (references users.id), not null |
+| followed_id | int         | FK (references users.id), not null |
 | created_at  | date_time   |                                    |
 | updated_at  | date_time   |                                    |
 
