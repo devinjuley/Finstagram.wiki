@@ -7,7 +7,7 @@
 
 ## NavBar
 ### Methods:
-* POST - /search/:field
+* GET - /search/:field
 * GET - Create Post Modal - /createpost
 * GET - Profile Page - /account/:id
 * GET - Main Feed Page - /
