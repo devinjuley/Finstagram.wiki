@@ -5,3 +5,5 @@ Welcome to the Finstagram wiki!
 ## [Feature List](https://github.com/devinjuley/Finstagram/wiki/Feature-List)
 
 ## [Database Schema](https://github.com/devinjuley/Finstagram/wiki/Database-Schema)
+
+## [Feature List](https://github.com/devinjuley/Finstagram/wiki/Feature-List)
