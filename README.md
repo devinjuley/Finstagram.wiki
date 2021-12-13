@@ -1,5 +1,5 @@
 ## Summary
-Finstagram is an Instagram clone with very slight variations to HTML/CSS.  Users can sign-up/login and create posts with photos or make comments on posts.  Logged in users can also edit/delete their own posts and comments.
+[Finstagram](https://finstagram-social.herokuapp.com/) is an Instagram clone with very slight variations to HTML/CSS.  Users can sign-up/login and create posts with photos or make comments on posts.  Logged in users can also edit/delete their own posts and comments.
 
 ## Overall Structure
 The app includes the following four features: full CRUD for posts, full CRUD for comments, search for user by username/first name/last name, and the ability to follow other users and have their posts populate your main feed.
