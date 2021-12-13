@@ -8,6 +8,4 @@ Welcome to the Finstagram wiki!
 
 ## [Database Schema](https://github.com/devinjuley/Finstagram/wiki/Database-Schema)
 
-## [Feature List](https://github.com/devinjuley/Finstagram/wiki/Feature-List)
-
 ## [Routes](https://github.com/devinjuley/Finstagram/wiki/Routes)
