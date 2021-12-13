@@ -54,7 +54,7 @@ All frontend routes and components were designed in React using Javascript codin
 
 ## Login/Splash Page
 When an unregistered user first visits the website, they are presented with a Splash page that includes a login form and a link to sign up.
-![GitHub Logo]()
+![GitHub Logo](https://i.imgur.com/eHdW809.png)
 
 ## Sign-up Page
 When a user clicks sign up on the login/splash page, they are redirected to the sign-up form to create an account.
