@@ -27,7 +27,7 @@
 ***
 
 # Posts
-## User Stories
+## User Story
 * As a registered and logged in user, I want to be able to create a new post, edit the caption, and delete the post
 ## Acceptance Criteria
 * On the navbar, there is a plus sign
